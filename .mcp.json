@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mergeramp": {
+      "type": "http",
+      "url": "https://app.mergeramp.com/mcp"
+    }
+  }
+}
