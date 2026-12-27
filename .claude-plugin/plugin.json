@@ -1,7 +1,7 @@
 {
   "name": "mergeramp",
   "displayName": "MergeRamp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Ask Claude about your MergeRamp merge queues, check a repository's GitHub setup, and make your CI run on Parallel testing's test pull requests. Connects the read-only MergeRamp MCP server.",
   "author": {
     "name": "MergeRamp",
@@ -9,7 +9,7 @@
     "url": "https://www.mergeramp.com"
   },
   "homepage": "https://www.mergeramp.com/docs/mcp",
-  "repository": "https://github.com/positive-reach/mergeramp-claude-plugin",
+  "repository": "https://github.com/positive-reach/mergeramp-plugin",
   "license": "Apache-2.0",
   "keywords": ["merge queue", "github", "pull requests", "ci", "mcp"],
   "documentationUrl": "https://www.mergeramp.com/docs/mcp",
